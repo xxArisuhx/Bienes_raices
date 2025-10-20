@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Página Web Bieneraices">
+    <meta name="keywords" lang="es" content="etiquetas, html, css"> 
+    <meta name="author" content="Adri Carmona"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Bieneraices</title>
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
+    <link rel="preload" href="Css/normalize.css" as="style">
+    <link rel="stylesheet" href="Css/normalize.css" as="style">
+    <link rel="preload" href="Css/styles.css" as="style">
+    <link rel="stylesheet" href="Css/styles.css" as="style">
+</head>
+<body>
+    <!--HEADER-->
+
+
+
+    <header class="site-header login">
+<div class="contenedor contenido-login"> <!--Apertura de contenedor-->
+    <div class="barra"> <!--Apertura de barra-->
+        <!--Enlace de logotipo lleve a pagina principal-->
+        <a href="index.html">
+        <img src="img/logo.svg" alt="Logotipo Bieneraices">
+    </a>
+    <div class="mobile-menu"> <!--Apertura menu Hamburguesa-->
+    <a href="#navegacion"><!--id para el enlace del menu-->
+     <img src="img/barras.svg" alt="Icono Menu">
+    </a>
+    </div> <!-- Cierre menu Hamburguesa-->
+    <nav id="navegacion" class="navegacion">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.HTML">Nosotros</a>
+        <a href="anuncios.HTML">Anuncios</a>
+        <a href="blog.html">Blog</a>
+        <a href="contacto.HTML">Contacto</a>
+        <a href="login.html">Login</a>
+    </nav>
+    </div> <!--Cierre de barra-->
+</div> <!--Cierre de contenedor-->
+    </header>
+
+
+    <!--FIN HEADER-->
+    <div class="contenedor-Plogin">
+        <div class="contenedor-login">
+            <div class="contenedor-img"></div>
+
+            <h3>¿Aún no tienes cuenta?</h3>
+            <h4>Registrate</h4>
+            <div class="contenido">
+                <button class="singUp"onclick="singUp()">Registrarse</button>
+                <form action="" class="desplegable">
+                    <label for="nombre"></label>
+                    <input type="text" class="nombre" placeholder="Su nombre">
+                    <label for="usser"></label>
+                    <input type="text" class="usser" placeholder="Su Correo electronico">
+                    <label for="contra"></label>
+                    <input type="text" class="contra" placeholder="Su contraseña">
+                </form>
+            </div>
+            <h3>¿Ya tienes cuenta?</h3>
+            <div class="contenido">
+                <button class="loginBotton" onclick="login()">Iniciar sesion</button>
+                <form action="" class="desplegable">
+                    <label for="user"></label>
+                    <input type="text" id="user" placeholder="Su Correo electronico">
+                    <label for="password"></label>
+                    <input type="text" id="password" placeholder="Su contraseña">
+                </form>
+            </div>
+        </div>
+        
+
+</div>
+
+
+    
+    <footer class="site-footer seccion">
+        <div class="contenedor contenedor-footer"><!--Apertura contenedor-footer-->
+            <nav class="navegacion">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.HTML">Nosotros</a>
+                <a href="anuncios.HTML">Anuncios</a>
+                <a href="blog.html">Blog</a>
+                <a href="contacto.HTML">Contacto</a>
+            </nav>
+            <p class="copyright">Todos los derechos reservados 2024 &copy; </p>
+        </div><!--Cierre contenedor-footer-->
+    </footer>
+</body>
+</html>

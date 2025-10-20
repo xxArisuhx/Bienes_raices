@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Página Web Bieneraices">
+    <meta name="keywords" lang="es" content="etiquetas, html, css"> 
+    <meta name="author" content="Adri Carmona"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contacto</title>
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
+    <link rel="preload" href="Css/normalize.css" as="style">
+    <link rel="stylesheet" href="Css/normalize.css" as="style">
+    <link rel="preload" href="Css/styles.css" as="style">
+    <link rel="stylesheet" href="Css/styles.css" as="style">
+</head>
+
+<body>
+    <header class="site-header ">
+        <div class="contenedor contenido-header"> <!--Apertura de contenedor-->
+            <div class="barra"> <!--Apertura de barra-->
+                <!--Enlace de logotipo lleve a pagina principal-->
+                <a href="index.html">
+                <img src="img/logo.svg" alt="Logotipo Bieneraices">
+            </a>
+            <div class="mobile-menu"> <!--Apertura menu Hamburguesa-->
+            <a href="#navegacion"><!--id para el enlace del menu-->
+             <img src="img/barras.svg" alt="Icono Menu">
+            </a>
+            </div> <!-- Cierre menu Hamburguesa-->
+            <nav id="navegacion" class="navegacion">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.HTML">Nosotros</a>
+                <a href="anuncios.html">Anuncios</a>
+                <a href="blog.html">Blog</a>
+                <a href="contacto.HTML">Contacto</a>
+                <a href="login.html">Login</a>
+            </nav>
+            </div> <!--Cierre de barra-->
+        </div> <!--Cierre de contenedor-->
+            </header>
+
+     <h1 class="fw-300 centrar-texto">Contacto</h1>
+     <img src="img/destacada3.jpg" alt="imagen principal">
+     <main class="contenedor seccion contenido-centrado">
+        <h2 class="fw-300 centrar-texto">Llena el formulario de contacto</h2>
+
+        <form class="contacto" action="">
+            <fieldset><!--Agrupa campos de formulario-->
+                <legend>Información Personal</legend>
+                <!--Nombre-->
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Tu Nombre">
+                 <!--E-mail-->
+                 <label for="email">E-mail:</label>
+                <input type="email" id="e-mail" placeholder="Tu E-mail" required>
+                 <!--Telefono-->
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" placeholder="Tu Teléfono" required>
+                <!--Mensaje-->
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje"></textarea>
+            </fieldset>
+    
+            <fieldset>
+                <legend>Información sobre Propiedad</legend>
+                <label for="opciones">Vende o Compra</label>
+                <select id="opciones">
+                    <option value="" disabled selected>--Seleccione--</option> <!--Seleccionar por defecto-->
+                    <option value="Compra">Compra</option>
+                    <option value="Vende">Vende</option>
+                </select>
+                <label for="cantidad">Cantidad:</label>
+                <input type="number" min="0" max="100" step="5"> <!--salta de 5 en 5 el step-->
+            </fieldset>
+    
+            <fieldset>
+                <legend>Contacto</legend>
+                <p>Como desea ser contactado</p>
+    
+                <div class="forma-contacto">
+                <!--Telefono-->
+                <label for="telefono">Teléfono:</label>
+                <input type="radio" name="contacto" value="telefono" id="telefono">
+    
+                 <!--Correo-->
+                 <label for="correo">E-mail:</label>
+                 <input type="radio" name="contacto" value="correo" id="correo">
+            </div>
+            <p>Si eligio teléfono, elija la fecha y hora</p>
+            <!--Fecha-->
+            <label for="fecha">Fecha:</label>
+            <input type="date" id="fecha">
+            <!--Hora-->
+            <label for="hora">Hora:</label>
+            <input type="time" id="hora" min="09:00" max="18:00">
+            </fieldset>
+            <input type="submit" value="Enviar" class="boton boton-verde">
+        </form>
+     </main>
+
+     <footer class="site-footer seccion">
+        <div class="contenedor contenedor-footer"><!--Apertura contenedor-footer-->
+            <nav class="navegacion">
+                <a href="index.HTML">Inicio</a>
+                <a href="nosotros.HTML">Nosotros</a>
+                <a href="anuncios.HTML">Anuncios</a>
+                <a href="blog.html">Blog</a>
+                <a href="contacto.HTML">Contacto</a>
+            </nav>
+            <p class="copyright">Todos los derechos reservados 2024 &copy; </p>
+        </div><!--Cierre contenedor-footer-->
+     </footer>
+
+     <script src="./js/scripts.js"></script>
+        
+</body>
+</html>
